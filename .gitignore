@@ -16,6 +16,9 @@ Labs/placement data analysis
 
 & 'c:\DJSCE\DJSCE\Labs\placement data analysis'
 
+# Environment files
+*.env
+
 # Precompiled Headers
 *.gch
 *.pch
