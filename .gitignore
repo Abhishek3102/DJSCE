@@ -12,6 +12,10 @@
 *.map
 *.exp
 
+Labs/placement data analysis
+
+& 'c:\DJSCE\DJSCE\Labs\placement data analysis'
+
 # Precompiled Headers
 *.gch
 *.pch
